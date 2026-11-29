@@ -1,0 +1,45 @@
+game_id,period,clock_remaining,replay_whistle_s,release_dot,release_confidence,goal_line_dot,request_observation,note
+2017030415,1,13:21,590,left,clear,right,not_applicable,Near-side Washington clearance travels toward far corner; league records near dot.
+2017030415,1,01:55,1332,left,clear,,not_applicable,Washington clears from near corner; crossing side is blurred.
+2019020272,1,11:06,550,right,probable,,not_observed,Possible far-half Boston touch; edited directly to the near-dot draw.
+2019020272,1,04:11,985,left,clear,left,not_observed,Florida clears from far half and puck reaches far side; replay jumps to the near-dot draw.
+2019020272,2,05:05,2332,right,clear,right,not_observed,Hoffman clears along far boards; cut to players already at far dot.
+2019020272,3,17:20,2950,right,clear,,not_observed,Yandle clears from near half; edit jumps to near-dot puck drop.
+2017030226,3,03:37,4343.5,right,clear,,not_applicable,Pittsburgh clears from far half across neutral ice; edit jumps to a draw close-up.
+2017030226,3,18:59,3233,right,probable,,not_applicable,Pittsburgh skater appears to send the puck from far of the longitudinal midline.
+2017030415,1,00:59,1391,,obscured,,not_applicable,Tight view in Vegas end cuts to wide view after the puck is already moving.
+2017030415,1,03:12,1214.5,right,clear,right,not_applicable,Vegas plays it up the near wall under pressure and puck stays in the near lane.
+2017030415,2,05:31,2897.5,left,clear,,not_applicable,Vegas clears from near boards below the centre dot; puck later rounds the far boards.
+2017030415,3,11:20,4177,right,probable,,not_applicable,Vegas sends puck out from the near half amid a group of players; camera follows down near lane.
+2017030226,1,01:54,1384.5,left,clear,,not_applicable,Washington clears from the far boards and the puck is followed into Pittsburgh's end.
+2017030226,2,04:34,2766.5,left,clear,left,not_applicable,Pittsburgh sends the puck along the far-side boards through neutral ice and across the goal line.
+2017030226,2,09:36,2343,right,probable,right,not_applicable,The clearance looks to start in the near half in traffic and reaches the near corner.
+2017030226,3,00:32,4590.5,right,clear,right,not_applicable,Washington defender behind the goal sends the puck from the near half along the near lane.
+2017030226,3,11:12,3770.5,left,clear,,not_applicable,Washington clears up the far boards before the long pan and linesperson signal.
+2017030415,3,08:00,4546.5,left,probable,,not_applicable,Vegas appears to clear from a battle at the far wall; the scoreboard is briefly covered.
+2017030415,3,04:19,4844.5,right,clear,,not_applicable,Washington clears from the far boards in its own end after a scramble near the net.
+2018030187,1,13:08,478.5,right,clear,right,not_applicable,Vegas clears out along the near wall and the puck stays in that lane.
+2018030187,1,04:03,997,left,clear,,not_applicable,San Jose clears from the near-side board battle; the chase ends in the far corner.
+2018030187,2,18:15,1432,right,probable,,not_applicable,San Jose appears to clear from the near half; the release is fast and partly blurred.
+2018030187,2,14:59,1635.5,left,clear,left,not_applicable,Vegas clears from the near side of the zone and the puck reaches the near-side end boards.
+2018030187,2,08:11,2144,left,clear,,not_applicable,Vegas plays it from the near side behind its own goal and the camera pans down the ice.
+2018030187,3,19:07,2736.5,right,clear,,not_applicable,Vegas clears out of the near-board contest below the centre dot.
+2018030187,3,17:06,2881.5,right,clear,right,not_applicable,Vegas clears from the near half and the puck travels down the near side.
+2018030187,3,05:23,4023,left,clear,,not_applicable,San Jose clears from along the near wall; puck rounds the end boards after the whistle.
+2019020803,1,14:23,495,left,clear,,not_observed,Edmonton clears from the near boards; the broadcast shows the opposite end and a goalie close-up during the stoppage.
+2019020803,3,05:41,4363.5,left,clear,,not_observed,Calgary clears along the far boards and the video dissolves to the draw.
+2019020951,1,19:01,154,right,probable,,not_observed,Carolina clearing touch appears to be at the far wall; low camera and a cut make the geometry less certain.
+2019020951,1,03:21,1321,right,clear,left,not_observed,Carolina clears in the far-board battle and the puck reaches the near lane; edited to play after the draw.
+2019020951,2,17:35,1730.5,right,probable,,not_observed,Toronto appears to clear out of the far-board battle; video cuts to the near-dot draw.
+2019020951,2,12:44,2141.5,left,clear,,not_observed,Toronto sends the puck out on the near side; officials are shown in the opposite zone before the cut.
+2019020951,3,04:26,4998,left,probable,,not_observed,Carolina clears out of traffic along the near wall; the touch is partly obscured.
+2019020951,3,02:00,5163.5,right,probable,right,not_observed,Carolina clears from far-side traffic and puck reaches the far boards; Toronto bench is shown later without an identifiable exchange.
+2017030226,3,04:40,4278.5,right,clear,,not_applicable,Pittsburgh clears from the far boards and the next shot shows the restart already played.
+2019020803,1,18:17,230,left,clear,,not_observed,Edmonton clears from the near half; the camera moves to Calgary goal then goalkeeper close-ups and a replay.
+2019020803,1,14:05,536,right,clear,,not_observed,Edmonton clears along far boards; the broadcast clock shows 14:06 near the whistle and the next clip resumes play at 14:03.
+2019020803,1,13:56,547,right,clear,right,not_observed,Edmonton sends it down the far lane; footage cuts from the whistle to the play after the draw.
+2019020803,1,03:38,1407.5,right,clear,,not_observed,Calgary sends it down from the near half; crossed view at the restart comes after any bench interaction.
+2019020803,1,02:36,1475.5,right,clear,right,not_observed,Edmonton clears from the far wall and the edit jumps from the chase to play after the restart.
+2019020803,3,16:43,3588,right,clear,left,not_observed,Edmonton clears from far-side traffic and the puck reaches the near side; the replay cuts between ends.
+2019020951,3,17:35,4006,right,clear,right,not_observed,Toronto clears from the near wall and the puck crosses in the near lane; the stoppage cuts to goalie coverage.
+2019020951,3,19:45,3829.5,left,clear,,not_observed,Toronto clears from the far boards; an edit cuts from the icing to play already underway.

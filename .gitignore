@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.DS_Store
+/output/
+/paper/
+/data/*
+!/data/paper/
+/data/paper/*
+!/data/paper/full_feed_checksums.csv
+!/data/paper/full_feed_estimates.csv
+!/data/paper/full_feed_summary.csv
+!/data/paper/official_feed_summary.csv
+!/data/video-review/
+/data/video-review/*
+!/data/video-review/coded.csv
+!/data/video-review/observations.csv

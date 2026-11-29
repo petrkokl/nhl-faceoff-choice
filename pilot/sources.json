@@ -1,0 +1,62 @@
+[
+  {
+    "year": 2014,
+    "name": "play_by_play_lite_2014.parquet",
+    "sha256": "c39d4aaac3c994a2c9df78e80bef429ad621e395fb721b7d6fd91a6a90f15803",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2014.parquet"
+  },
+  {
+    "year": 2015,
+    "name": "play_by_play_lite_2015.parquet",
+    "sha256": "58bfedc08aabbb2b2262399ec1439a96a8add0618733135805fa3c64b205276f",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2015.parquet"
+  },
+  {
+    "year": 2016,
+    "name": "play_by_play_lite_2016.parquet",
+    "sha256": "c6ff4eed7f280385dcc1995ef1647943cdd81c9197de7162765aa56701af65b8",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2016.parquet"
+  },
+  {
+    "year": 2017,
+    "name": "play_by_play_lite_2017.parquet",
+    "sha256": "9b62bdfb5e9ce926a7f0d76093a9bcc7bb0963cc7fa70f0b7ca6fc2a637c165d",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2017.parquet"
+  },
+  {
+    "year": 2018,
+    "name": "play_by_play_lite_2018.parquet",
+    "sha256": "c43d21c1f04dd41fbb0f3b1ebafa4faa82e26f3a83e93b2ee9faa0e0f9400b9e",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2018.parquet"
+  },
+  {
+    "year": 2019,
+    "name": "play_by_play_lite_2019.parquet",
+    "sha256": "e10a8d9d97491b31a2008ef48bf6c5e8963ea09538faf5f0108b8e0f9b6b14b9",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2019.parquet"
+  },
+  {
+    "year": 2020,
+    "name": "play_by_play_lite_2020.parquet",
+    "sha256": "8fb3ef053fa589ff0a615415971e46138949c54daafa957be3b041d0b2843fb8",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2020.parquet"
+  },
+  {
+    "year": 2021,
+    "name": "play_by_play_lite_2021.parquet",
+    "sha256": "43e626ae497867f360e4f4552e3be74daeb336ff35fcbe41570dd51b06023c6a",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2021.parquet"
+  },
+  {
+    "year": 2022,
+    "name": "play_by_play_lite_2022.parquet",
+    "sha256": "ca87e6cdecca5c5017f55a0b751b177120927155070caff69efd983dc2ccc796",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2022.parquet"
+  },
+  {
+    "year": 2023,
+    "name": "play_by_play_lite_2023.parquet",
+    "sha256": "2745e2198d09969a96eeecbef265a589ce6f3543e44db5c2057849f8a7d643df",
+    "url": "https://github.com/sportsdataverse/sportsdataverse-data/releases/download/nhl_pbp_lite/play_by_play_lite_2023.parquet"
+  }
+]

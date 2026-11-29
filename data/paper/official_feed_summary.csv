@@ -1,0 +1,4 @@
+restart,draws,matched,attacking_end_agrees,same_clock_reason,strict_stop_link,prior_event_agrees,prior_event_in_window,ten_second_outcome_agrees
+freeze,343,343,343,343,290,288,343,340
+icing,475,475,474,475,465,0,0,471
+netting,91,91,91,91,78,78,91,90
